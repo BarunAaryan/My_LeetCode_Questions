@@ -109,6 +109,7 @@ Here are all the LeetCode questions I have solved with their answers.
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1552-build-an-array-with-stack-operations](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/1552-build-an-array-with-stack-operations) |
 ## Simulation
@@ -142,6 +143,7 @@ Here are all the LeetCode questions I have solved with their answers.
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0101-symmetric-tree) |
@@ -152,6 +154,7 @@ Here are all the LeetCode questions I have solved with their answers.
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0101-symmetric-tree) |
@@ -166,6 +169,7 @@ Here are all the LeetCode questions I have solved with their answers.
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0101-symmetric-tree) |
