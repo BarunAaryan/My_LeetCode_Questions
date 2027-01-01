@@ -151,6 +151,7 @@ Here are all the LeetCode questions I have solved with their answers.
 | [0101-symmetric-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0110-balanced-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0222-count-complete-tree-nodes) |
@@ -164,6 +165,7 @@ Here are all the LeetCode questions I have solved with their answers.
 | [0100-same-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0110-balanced-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0543-diameter-of-binary-tree) |
@@ -183,6 +185,7 @@ Here are all the LeetCode questions I have solved with their answers.
 | [0101-symmetric-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0110-balanced-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0222-count-complete-tree-nodes) |
