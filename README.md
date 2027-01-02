@@ -152,6 +152,7 @@ Here are all the LeetCode questions I have solved with their answers.
 | [0102-binary-tree-level-order-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0110-balanced-binary-tree/) | Easy |
+| [0124-binary-tree-maximum-path-sum](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0222-count-complete-tree-nodes) |
@@ -166,6 +167,7 @@ Here are all the LeetCode questions I have solved with their answers.
 | [0101-symmetric-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0110-balanced-binary-tree/) | Easy |
+| [0124-binary-tree-maximum-path-sum](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0543-diameter-of-binary-tree) |
@@ -186,6 +188,7 @@ Here are all the LeetCode questions I have solved with their answers.
 | [0102-binary-tree-level-order-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0110-balanced-binary-tree/) | Easy |
+| [0124-binary-tree-maximum-path-sum](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0222-count-complete-tree-nodes) |
@@ -226,6 +229,7 @@ Here are all the LeetCode questions I have solved with their answers.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0005-longest-palindromic-substring) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0410-split-array-largest-sum](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/main/0410-split-array-largest-sum/) | Hard |
 ## Divide and Conquer
 |  |
@@ -253,4 +257,8 @@ Here are all the LeetCode questions I have solved with their answers.
 |  |
 | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/BarunAaryan/My_LeetCode_Questions/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
